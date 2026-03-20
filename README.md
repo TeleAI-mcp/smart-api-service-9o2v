@@ -1,2 +1,3 @@
-# smart-api-service-9o2v
-Automated issue comment bot repository
+# Smart Api Service 9O2V
+
+Automated issue comment bot repository.
